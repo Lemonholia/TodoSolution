@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+		<PackageId>Todo.Core</PackageId>
+		<Version>0.1.0</Version>
+		<Authors>Lemonholia</Authors>
+		<Company>io.natk</Company>
+		<Description>Todo core library with JSON persistence</Description>
+		<PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+		<RepositoryUrl>https://github.com/Lemonholia/TodoSolution</RepositoryUrl>
+	</PropertyGroup>
+
+</Project>
